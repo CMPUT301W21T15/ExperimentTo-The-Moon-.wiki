@@ -66,13 +66,14 @@ As an owner or experimenter, I want to edit the contact information in my profil
 US 04.03.01
 As an owner or experimenter, I want to retrieve and show the profile of a presented username so that I can find the profile of an experimenter or owner and look at their relevant info.
 
+
 # Searching
 
 US 05.01.01
-As an experimenter, I want to specify a keyword, and search for all experiments that are available.
+As an experimenter, I want to specify a keyword, and search for all experiments that are available. So that I am able to find experiments that I would like to help with.
 
 US 05.02.01
-As an experimenter, I want search results to show each experiment with its description, owner username, and status.
+As an experimenter, I want search results to show each experiment with its description, owner username, and status. So that I can make a more informed decision about the experiments without having to examine them each individually.
 
 
 
