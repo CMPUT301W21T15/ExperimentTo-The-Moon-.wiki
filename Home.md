@@ -1,7 +1,7 @@
 1 Story Point is 1 hour of continues work Story points are only integers.
 
-Requirements: to fill out
+Requirements: in projects
 
-UI storyboards: to fill out
+UI storyboards: in google slides
 
-UML Class Diagram: to fill out
+[UML Class Diagram](https://github.com/CMPUT301W21T15/ExperimentTo-The-Moon-/blob/main/UML%20Actualv2.png)
