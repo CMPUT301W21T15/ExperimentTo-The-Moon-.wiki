@@ -1,31 +1,32 @@
 # Experiment
 
 US 01.01.01
-As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
+As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. So that users will know what an experiment is and where it take place.
 
 US 01.02.01
-As an owner, I want to unpublish an experiment.
+As an owner, I want to unpublish an experiment. So that experiments that are no longer relevant are not seen
 
 US 01.03.01
-As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
+As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added. So that experiments will not have data corrupted after it has been concluded.
 
 US 01.04.01
-As an owner or experimenter, I want to subscribe to an experiment to participate in it.
+As an owner or experimenter, I want to subscribe to an experiment to participate in it. So that I have easier access to the experiments that I care about
 
 US 01.05.01
-As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
+As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. So that I am able to participate and help in experiments.
 
 US 01.08.01
-As an owner, I want to ignore certain experimenters results.
+As an owner, I want to ignore certain experimenters results. So that i can get stop people from adding fake results.
 
 US 01.09.01
-As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.
+As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials. So that I am able to get useful statistics about my experiment.
 
 US 01.06.01
-As an owner or experimenter, I want to see histograms of the results of trials.
+As an owner or experimenter, I want to see histograms of the results of trials. So that I am able to visually see the results of my experiment
 
 US 01.07.01
-As an owner or experimenter, I want to see plots of the results of trials over time.
+As an owner or experimenter, I want to see plots of the results of trials over time. So that I am able to visually see the change over time to my experiment
+
 
 
 
