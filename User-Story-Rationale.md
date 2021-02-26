@@ -39,7 +39,7 @@ US 02.02.01
 As an experimenter or owner, I want to ask to reply to questions about an experiment so that there is better communication regarding an experiment.
 
 US 02.03.01
-As an experimenter or owner, I want to browse questions and replies about an experiment so that I can allow for even better communication between experimenters/owners.
+As an experimenter or owner, I want to browse questions and replies about an experiment so that I can read them and this allows for even better communication between experimenters/owners.
 
 
 
