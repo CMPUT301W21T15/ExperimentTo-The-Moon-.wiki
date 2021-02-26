@@ -33,13 +33,13 @@ As an owner or experimenter, I want to see plots of the results of trials over t
 # Questions
 
 US 02.01.01
-As an experimenter, I want to ask a question about an experiment.
+As an experimenter, I want to ask a question about an experiment. So that I am able to clearly understand what an experiment is about.
 
 US 02.02.01
-As an experimenter or owner, I want to ask to reply to questions about an experiment.
+As an experimenter or owner, I want to ask to reply to questions about an experiment. So that I am able to help others understand details of an experiment. 
 
 US 02.03.01
-As an experimenter or owner, I want to browse questions and replies about an experiment.
+As an experimenter or owner, I want to browse questions and replies about an experiment. So that I do not ask repeat questions about an experiment.
 
 # QR Codes
 
