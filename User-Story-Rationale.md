@@ -33,29 +33,26 @@ As an owner or experimenter, I want to see plots of the results of trials over t
 # Questions
 
 US 02.01.01
-As an experimenter, I want to ask a question about an experiment. So that I am able to clearly understand what an experiment is about.
+As an experimenter, I want to ask a question about an experiment.
 
 US 02.02.01
-As an experimenter or owner, I want to ask to reply to questions about an experiment. So that I am able to help others understand details of an experiment. 
+As an experimenter or owner, I want to ask to reply to questions about an experiment.
 
 US 02.03.01
-As an experimenter or owner, I want to browse questions and replies about an experiment. So that I do not ask repeat questions about an experiment.
+As an experimenter or owner, I want to browse questions and replies about an experiment.
+
+
 
 # QR Codes
 
 US 03.01.01
-As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).
+As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to) so that experiments can be represented as QR codes which serve as a base for further QR code operations.
 
 US 03.02.01
-As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.
+As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to so that I do not have to manually enter trial results into the program.
 
 US 03.03.01
-As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial.
-
-
-
-
-
+As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial so that I can use existing bar codes instead of having to print new QR codes.
 
 
 # User profile
