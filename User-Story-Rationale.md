@@ -80,7 +80,7 @@ As an experimenter, I want search results to show each experiment with its descr
 # Location
 
 US 06.01.01
-As an owner, I want to specify a Geo-location is required or not for trials. So that I am not asked to add a Geo-Location if I choose not to have one.
+As an owner, I want to specify a Geo-location is required or not for trials. So that no one is asked to add a Geo-Location if I choose not to have it as required.
 
 US 06.02.01
 As an experimenter, I want to add Geo-location to experimental trials that need it. So that my Geo-location is recorded. 
@@ -89,6 +89,7 @@ US 06.03.01
 As an experimenter, I want to be warned about geo-location trials. So that I am aware that I will have to add my Geo-Location for those trials.
 
 US 06.04.01
-As an experimenter, I want to see a map of geo-locations of a geo-location enabled expirement. So that I can see the Geo-Locations of where experiments are taking place.
+As an experimenter, I want to see a map of geo-locations of a geo-location enabled expirement. So that I can see the Geo-Locations of where Geo-location required experiments are taking place.
+
 
 
