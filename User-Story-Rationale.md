@@ -33,13 +33,13 @@ As an owner or experimenter, I want to see plots of the results of trials over t
 # Questions
 
 US 02.01.01
-As an experimenter, I want to ask a question about an experiment.
+As an experimenter, I want to ask a question about an experiment so that there is communication between an experimenter, and people viewing an experiment and if there is an error/uncertainty, it can be addressed here.
 
 US 02.02.01
-As an experimenter or owner, I want to ask to reply to questions about an experiment.
+As an experimenter or owner, I want to ask to reply to questions about an experiment so that there is better communication regarding an experiment.
 
 US 02.03.01
-As an experimenter or owner, I want to browse questions and replies about an experiment.
+As an experimenter or owner, I want to browse questions and replies about an experiment so that I can allow for even better communication between experimenters/owners.
 
 
 
